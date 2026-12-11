@@ -48,7 +48,7 @@ I enjoy building practical systems, securing networks, developing software, and 
 - 💻 Clean Code
 - 🤖 Robotics & Simulation
 - 🎯 Real-World Impact
-- 🧠
+- 🧠 Continuous Learning
 
 </td>
 </tr>
@@ -114,7 +114,7 @@ $ Building reusable software systems...
 $ Growing cybersecurity skills...
 $ Improving networking knowledge...
 $ Creating robotics simulations...
-$ Always learning...
+$
 ```
 
 </td>
