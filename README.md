@@ -20,7 +20,7 @@
 
 ## 👤 Profile
 
-**Simba7643**  
+**Simba7643(Nahom)**  
 📍 Ethiopia  
 🛡️ Building safer digital systems  
 💻 Software + Security + Networking+ Robotics
