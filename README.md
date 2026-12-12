@@ -170,7 +170,7 @@ A full-stack hotel booking system with user-facing and management workflows.
 
 ### 🤖 Robot Simulation
 
-A C + Python robot-arm simulation using reusable motion modules, socket communication, DLL/`ctypes` integration, VPython visualization, parent-child mechanics, PS/SS motion standards, and timing chains.
+A C + Python robot-arm simulation using reusable motion modules, socket communication, DLL/`ctypes` integration, VPython visualization, parent-child mechanics, PS/SS motion standards, and timing chains and dancing the robot  with different with music .
 
 **Tech:** `C` `Python` `Sockets` `VPython` `Arduino`
 
