@@ -187,6 +187,7 @@ A C + Python robot-arm simulation using reusable motion modules, socket communic
 
 ```text
 
+
 PS — Primitive Standard
 ├── side_move()
 ├── lift_move()
