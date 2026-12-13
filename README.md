@@ -239,6 +239,7 @@ The same reusable C motion logic can later be compiled into MCU firmware, while 
 
 ## 🎯 Areas of Interest
 
+
 `Network Security` · `Ethical Hacking` · `System Administration` · `Web Development` · `Cloud & Linux` · `Robotics` · `Software Engineering` · `Problem Solving`
 
 ---
