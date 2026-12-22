@@ -67,6 +67,7 @@ I enjoy building practical systems, securing networks, developing software, and 
 ### Programming
 
 
+
 ![Python](https://img.shields.io/badge/Python-111827?style=for-the-badge&logo=python)
 ![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript)
 ![React](https://img.shields.io/badge/React-111827?style=for-the-badge&logo=react)
